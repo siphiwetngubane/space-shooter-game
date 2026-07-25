@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# JetBrains
+.idea/
+
+# User files
+*.user
+*.suo
+
+# Build output
+Debug/
+Release/
